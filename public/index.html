@@ -1113,12 +1113,13 @@ function renderTop(){
 
 function renderTree(){
   const q = UI.q.trim().toLowerCase();
-  const shown = n => UI.showDeleted || !n.effDel;
+  const isHeaderNode = n => { let top=n; while(top.parent) top=top.parent; return top.type==='group' && HEADER_GROUPS.has(top.id); };
+  const shown = n => !isHeaderNode(n) && (UI.showDeleted || !n.effDel);
   let keep = null, hits = new Set(), hiddenHits = 0;
   if(q){
     keep = new Set();
     for(const n of M.nodes.values()){
-      if(!matches(n,q)) continue;
+      if(isHeaderNode(n) || !matches(n,q)) continue;
       if(!shown(n)){ hiddenHits++; continue; }
       hits.add(n.key); keep.add(n.key); ancestors(n).forEach(a=>keep.add(a.key));
     }
@@ -1136,7 +1137,9 @@ function renderTree(){
   if(!rows) out.push('<div class="empty">ไม่พบรายการที่ตรงกับคำค้น</div>');
   $('#grid').innerHTML = out.join('');
 
-  const hidden = UI.showDeleted ? [] : [...M.groups,...M.items].filter(n=>n.effDel);
+  const treeGroups = M.groups.filter(n=>!isHeaderNode(n));
+  const treeItems = M.items.filter(n=>!isHeaderNode(n));
+  const hidden = UI.showDeleted ? [] : [...treeGroups,...treeItems].filter(n=>n.effDel);
   const byParent = hidden.filter(n=>!isDel(n.row)).length;
   let info = '';
   if(q){
@@ -1147,8 +1150,8 @@ function renderTree(){
     if(byParent) info += ` (ในนี้มี ${byParent} รายการที่ deleted = 0 แต่ถูกซ่อนเพราะอยู่ใต้ Group/เมนูแม่ที่ถูกลบ)`;
   }
   $('#info').innerHTML = info;
-  const live = M.items.filter(n=>!n.effDel).length;
-  $('#foot').innerHTML = `<span>กำลังแสดง ${rows} แถว</span><span>Group ${M.groups.length} (ใช้งาน ${M.groups.filter(n=>!n.effDel).length})</span><span>Item ${M.items.length} (ใช้งานจริง ${live})</span><span>คลิกลูกศรเพื่อกาง/หุบ · Alt+คลิก = กาง/หุบทั้งกิ่ง · ลากแถวเพื่อย้าย/จัดลำดับ</span>`;
+  const live = treeItems.filter(n=>!n.effDel).length;
+  $('#foot').innerHTML = `<span>กำลังแสดง ${rows} แถว</span><span>Group ${treeGroups.length} (ใช้งาน ${treeGroups.filter(n=>!n.effDel).length})</span><span>Item ${treeItems.length} (ใช้งานจริง ${live})</span><span>คลิกลูกศรเพื่อกาง/หุบ · Alt+คลิก = กาง/หุบทั้งกิ่ง · ลากแถวเพื่อย้าย/จัดลำดับ</span>`;
 }
 
 function rowHtml(n,kidCount,open){
