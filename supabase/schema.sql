@@ -175,7 +175,7 @@ BEGIN
     RETURN jsonb_build_object('saved', false, 'version', v_current);
   END IF;
 
-  DELETE FROM public.menu_permissiongroup;
+  DELETE FROM public.menu_permissiongroup WHERE true;
   INSERT INTO public.menu_permissiongroup (
     permissiongroupid, permissioncategoryid, permissiongrouptype,
     permissiongrouporder, permissiongroupicon, permissiongroupparam,
@@ -198,7 +198,7 @@ BEGIN
     hideselectmenu INTEGER
   );
 
-  DELETE FROM public.menu_permissiongroupname;
+  DELETE FROM public.menu_permissiongroupname WHERE true;
   INSERT INTO public.menu_permissiongroupname (
     permissiongroupnameid, permissiongroupid, permissiongroupname, langid
   )
@@ -211,7 +211,7 @@ BEGIN
     langid INTEGER
   );
 
-  DELETE FROM public.menu_permissionitem;
+  DELETE FROM public.menu_permissionitem WHERE true;
   INSERT INTO public.menu_permissionitem (
     permissionitemid, permissiongroupid, permissionitemparam,
     permissionitemtranslate, permissionitemcontroller, permissionitemurl,
@@ -244,7 +244,7 @@ BEGIN
     permissionitemicon TEXT
   );
 
-  DELETE FROM public.menu_permissionitemname;
+  DELETE FROM public.menu_permissionitemname WHERE true;
   INSERT INTO public.menu_permissionitemname (
     permissionitemnameid, permissionitemid, permissionitemname, langid
   )
