@@ -1,0 +1,9 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/menu-tree-management.html",
+      "destination": "/index.html"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Local SQLite database & backups
+*.db
+*.db.*
+*.bak
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+
+# Vercel & Node
+.vercel
+node_modules
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.claude/

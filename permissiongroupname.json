@@ -1,0 +1,302 @@
+[
+  {
+    "permissiongroupnameid": 10000,
+    "permissiongroupid": 10000,
+    "permissiongroupname": "CRM",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10001,
+    "permissiongroupid": 10000,
+    "permissiongroupname": "ระบบสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10002,
+    "permissiongroupid": 10001,
+    "permissiongroupname": "Points System",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10003,
+    "permissiongroupid": 10001,
+    "permissiongroupname": "ระบบแต้มสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10004,
+    "permissiongroupid": 10002,
+    "permissiongroupname": "Master Data",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10005,
+    "permissiongroupid": 10002,
+    "permissiongroupname": "จัดการข้อมูลหลัก",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10006,
+    "permissiongroupid": 10003,
+    "permissiongroupname": "Kiosk Configuration",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10007,
+    "permissiongroupid": 10003,
+    "permissiongroupname": "ตั้งค่า Kiosk",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10008,
+    "permissiongroupid": 10004,
+    "permissiongroupname": "Inventory",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10009,
+    "permissiongroupid": 10004,
+    "permissiongroupname": "จัดการคลังสินค้า",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10010,
+    "permissiongroupid": 10005,
+    "permissiongroupname": "Payment",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10011,
+    "permissiongroupid": 10005,
+    "permissiongroupname": "การชำระ",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10012,
+    "permissiongroupid": 10006,
+    "permissiongroupname": "Users",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10013,
+    "permissiongroupid": 10006,
+    "permissiongroupname": "พนักงาน",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10014,
+    "permissiongroupid": 10007,
+    "permissiongroupname": "Promotion",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10015,
+    "permissiongroupid": 10007,
+    "permissiongroupname": "โปรโมชัน",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10016,
+    "permissiongroupid": 10008,
+    "permissiongroupname": "Sale Mode",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10017,
+    "permissiongroupid": 10008,
+    "permissiongroupname": "ประเภทการขาย",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10018,
+    "permissiongroupid": 10009,
+    "permissiongroupname": "Administration",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10019,
+    "permissiongroupid": 10009,
+    "permissiongroupname": "จัดการระบบ",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10020,
+    "permissiongroupid": 10010,
+    "permissiongroupname": "Reports",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10021,
+    "permissiongroupid": 10010,
+    "permissiongroupname": "รายงาน",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10022,
+    "permissiongroupid": 10011,
+    "permissiongroupname": "Manage Store",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10023,
+    "permissiongroupid": 10011,
+    "permissiongroupname": "จัดการสาขา",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10024,
+    "permissiongroupid": 10012,
+    "permissiongroupname": "Manage Voucher",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10025,
+    "permissiongroupid": 10012,
+    "permissiongroupname": "จัดการบัตรกำนัล",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10026,
+    "permissiongroupid": 10013,
+    "permissiongroupname": "Interface",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10027,
+    "permissiongroupid": 10013,
+    "permissiongroupname": "เชื่อมต่อระบบอื่น",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10030,
+    "permissiongroupid": 10015,
+    "permissiongroupname": "Import Data",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10031,
+    "permissiongroupid": 10015,
+    "permissiongroupname": "นำเข้าข้อมูล",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10032,
+    "permissiongroupid": 10016,
+    "permissiongroupname": "Question",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10033,
+    "permissiongroupid": 10016,
+    "permissiongroupname": "คำถาม",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10100,
+    "permissiongroupid": 10100,
+    "permissiongroupname": "Test",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10101,
+    "permissiongroupid": 10100,
+    "permissiongroupname": "ทดสอบ",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 103,
+    "permissiongroupid": 102,
+    "permissiongroupname": "POS Order System",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 104,
+    "permissiongroupid": 102,
+    "permissiongroupname": "การจัดกการสั่งรายการอาหาร",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 101,
+    "permissiongroupid": 101,
+    "permissiongroupname": "POS Utility",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 102,
+    "permissiongroupid": 101,
+    "permissiongroupname": "การจัดการทั่วไป",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 105,
+    "permissiongroupid": 103,
+    "permissiongroupname": "POS Table",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 106,
+    "permissiongroupid": 103,
+    "permissiongroupname": "การจัดการเกี่ยวกับโต๊ะ",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 8100,
+    "permissiongroupid": 8000,
+    "permissiongroupname": "Inventory Online",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 8101,
+    "permissiongroupid": 8000,
+    "permissiongroupname": "Inventory Online",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10034,
+    "permissiongroupid": 10017,
+    "permissiongroupname": "Table Layout",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10035,
+    "permissiongroupid": 10017,
+    "permissiongroupname": "แผนผังโต๊ะของร้าน",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10028,
+    "permissiongroupid": 10014,
+    "permissiongroupname": "Customer Content",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10029,
+    "permissiongroupid": 10014,
+    "permissiongroupname": "เนื้อหาฝั่งลูกค้า",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10102,
+    "permissiongroupid": 10018,
+    "permissiongroupname": "Delivery",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10103,
+    "permissiongroupid": 10018,
+    "permissiongroupname": "เดลิเวอรี่",
+    "langid": 2
+  },
+  {
+    "permissiongroupnameid": 10104,
+    "permissiongroupid": 10019,
+    "permissiongroupname": "Layout Menu",
+    "langid": 1
+  },
+  {
+    "permissiongroupnameid": 10105,
+    "permissiongroupid": 10019,
+    "permissiongroupname": "การจัดวางเมนูร้าน",
+    "langid": 2
+  }
+]

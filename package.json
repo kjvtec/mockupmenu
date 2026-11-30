@@ -1,0 +1,13 @@
+{
+  "name": "mockup-menu",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Menu Tree Management deployed on Vercel with Supabase storage",
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

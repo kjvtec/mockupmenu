@@ -1,0 +1,3146 @@
+[
+  {
+    "permissionitemnameid": 10000,
+    "permissionitemid": 10001,
+    "permissionitemname": "Manage Member Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10001,
+    "permissionitemid": 10001,
+    "permissionitemname": "การจัดการกลุ่มสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10002,
+    "permissionitemid": 10002,
+    "permissionitemname": "Manage Member",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10003,
+    "permissionitemid": 10002,
+    "permissionitemname": "การจัดการสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10004,
+    "permissionitemid": 10003,
+    "permissionitemname": "Reward Management",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10005,
+    "permissionitemid": 10003,
+    "permissionitemname": "การจัดการสะสมแต้ม",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10006,
+    "permissionitemid": 10004,
+    "permissionitemname": "Redeem Management",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10007,
+    "permissionitemid": 10004,
+    "permissionitemname": "การจัดการแลกแต้ม",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10008,
+    "permissionitemid": 10005,
+    "permissionitemname": "Point Adjustment",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10009,
+    "permissionitemid": 10005,
+    "permissionitemname": "การจัดการปรับแต้ม",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10010,
+    "permissionitemid": 10006,
+    "permissionitemname": "Point Transfer",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10011,
+    "permissionitemid": 10006,
+    "permissionitemname": "การจัดการโอนแต้ม",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10012,
+    "permissionitemid": 10007,
+    "permissionitemname": "Point Registration",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10013,
+    "permissionitemid": 10007,
+    "permissionitemname": "การจัดการแต้มเมื่อสมัครสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10014,
+    "permissionitemid": 10008,
+    "permissionitemname": "Redeem On POS",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10015,
+    "permissionitemid": 10008,
+    "permissionitemname": "ปุ่มแลกแต้มบน POS",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10016,
+    "permissionitemid": 10009,
+    "permissionitemname": "Merchant",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10017,
+    "permissionitemid": 10009,
+    "permissionitemname": "ผู้ประกอบการ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10018,
+    "permissionitemid": 10010,
+    "permissionitemname": "Brand",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10019,
+    "permissionitemid": 10010,
+    "permissionitemname": "แบรนด์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10020,
+    "permissionitemid": 10011,
+    "permissionitemname": "Shop Category",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10021,
+    "permissionitemid": 10011,
+    "permissionitemname": "หมวดหมู่สาขา",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10240,
+    "permissionitemid": 10127,
+    "permissionitemname": "Layout Management",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10024,
+    "permissionitemid": 10013,
+    "permissionitemname": "Manage Material",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10025,
+    "permissionitemid": 10013,
+    "permissionitemname": "การจัดการวัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10026,
+    "permissionitemid": 10014,
+    "permissionitemname": "Manage Product",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10027,
+    "permissionitemid": 10014,
+    "permissionitemname": "การจัดการสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10028,
+    "permissionitemid": 10015,
+    "permissionitemname": "Kiosk",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10029,
+    "permissionitemid": 10015,
+    "permissionitemname": "Kiosk",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10030,
+    "permissionitemid": 10016,
+    "permissionitemname": "Inventory",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10031,
+    "permissionitemid": 10016,
+    "permissionitemname": "สินค้าคงคลัง",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10032,
+    "permissionitemid": 10017,
+    "permissionitemname": "Manage Payment",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10033,
+    "permissionitemid": 10017,
+    "permissionitemname": "การจัดการการชำระ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10034,
+    "permissionitemid": 10019,
+    "permissionitemname": "Manage Promotion",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10034,
+    "permissionitemid": 10018,
+    "permissionitemname": "Manage Users",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10035,
+    "permissionitemid": 10019,
+    "permissionitemname": "จัดการโปรโมชัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10035,
+    "permissionitemid": 10018,
+    "permissionitemname": "การจัดการพนักงาน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10036,
+    "permissionitemid": 10020,
+    "permissionitemname": "Manage Sale Mode",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10037,
+    "permissionitemid": 10020,
+    "permissionitemname": "การจัดการประเภทการขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10038,
+    "permissionitemid": 10021,
+    "permissionitemname": "Manage Financial",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10039,
+    "permissionitemid": 10021,
+    "permissionitemname": "การจัดการการเงิน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10040,
+    "permissionitemid": 10022,
+    "permissionitemname": "Manage Reason",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10041,
+    "permissionitemid": 10022,
+    "permissionitemname": "การจัดการเหตุผล",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10042,
+    "permissionitemid": 10023,
+    "permissionitemname": "Manage Header/Footer",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10043,
+    "permissionitemid": 10023,
+    "permissionitemname": "การจัดการหัวบิล/ท้ายบิล",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10046,
+    "permissionitemid": 10025,
+    "permissionitemname": "Credit Card Type",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10047,
+    "permissionitemid": 10025,
+    "permissionitemname": "ประเภทบัตรเครดิต",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10048,
+    "permissionitemid": 10026,
+    "permissionitemname": "Bank",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10049,
+    "permissionitemid": 10026,
+    "permissionitemname": "ธนาคาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10050,
+    "permissionitemid": 10027,
+    "permissionitemname": "Bank Account",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10051,
+    "permissionitemid": 10027,
+    "permissionitemname": "บัญชีธนาคาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10052,
+    "permissionitemid": 10028,
+    "permissionitemname": "Cash In/Out",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10053,
+    "permissionitemid": 10028,
+    "permissionitemname": "เงินสดเข้า/ออก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10054,
+    "permissionitemid": 10029,
+    "permissionitemname": "Expense",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10055,
+    "permissionitemid": 10029,
+    "permissionitemname": "ค่าใช้จ่าย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10056,
+    "permissionitemid": 10030,
+    "permissionitemname": "Reason Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10057,
+    "permissionitemid": 10030,
+    "permissionitemname": "กลุ่มเหตุผล",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10058,
+    "permissionitemid": 10031,
+    "permissionitemname": "Reason",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10059,
+    "permissionitemid": 10031,
+    "permissionitemname": "เหตุผล",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10060,
+    "permissionitemid": 10032,
+    "permissionitemname": "Shop Category Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10061,
+    "permissionitemid": 10032,
+    "permissionitemname": "กลุ่มหมวดหมู่สาขา",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10062,
+    "permissionitemid": 10033,
+    "permissionitemname": "Shop Category",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10063,
+    "permissionitemid": 10033,
+    "permissionitemname": "หมวดหมู่สาขา",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10064,
+    "permissionitemid": 10034,
+    "permissionitemname": "Shops",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10065,
+    "permissionitemid": 10034,
+    "permissionitemname": "สาขา",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10066,
+    "permissionitemid": 10035,
+    "permissionitemname": "Material Category Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10067,
+    "permissionitemid": 10035,
+    "permissionitemname": "กลุ่มหมวดหมู่วัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10068,
+    "permissionitemid": 10036,
+    "permissionitemname": "Material Category",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10069,
+    "permissionitemid": 10036,
+    "permissionitemname": "หมวดหมู่วัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10070,
+    "permissionitemid": 10037,
+    "permissionitemname": "Material Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10071,
+    "permissionitemid": 10037,
+    "permissionitemname": "กลุ่มวัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10072,
+    "permissionitemid": 10038,
+    "permissionitemname": "Material Dept",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10073,
+    "permissionitemid": 10038,
+    "permissionitemname": "หมวดวัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10074,
+    "permissionitemid": 10039,
+    "permissionitemname": "Material",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10075,
+    "permissionitemid": 10039,
+    "permissionitemname": "วัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10076,
+    "permissionitemid": 10040,
+    "permissionitemname": "Product Category Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10077,
+    "permissionitemid": 10040,
+    "permissionitemname": "กลุ่มหมวดหมู่สินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10078,
+    "permissionitemid": 10041,
+    "permissionitemname": "Product Category",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10079,
+    "permissionitemid": 10041,
+    "permissionitemname": "หมวดหมู่สินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10080,
+    "permissionitemid": 10042,
+    "permissionitemname": "Product Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10081,
+    "permissionitemid": 10042,
+    "permissionitemname": "กลุ่มสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10082,
+    "permissionitemid": 10043,
+    "permissionitemname": "Product Dept",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10083,
+    "permissionitemid": 10043,
+    "permissionitemname": "หมวดสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10084,
+    "permissionitemid": 10044,
+    "permissionitemname": "Product",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10085,
+    "permissionitemid": 10044,
+    "permissionitemname": "สินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10086,
+    "permissionitemid": 10045,
+    "permissionitemname": "Payment Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10087,
+    "permissionitemid": 10045,
+    "permissionitemname": "กลุ่มการชำระ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10088,
+    "permissionitemid": 10046,
+    "permissionitemname": "Payment",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10089,
+    "permissionitemid": 10046,
+    "permissionitemname": "การชำระ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10090,
+    "permissionitemid": 10047,
+    "permissionitemname": "User Role",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10091,
+    "permissionitemid": 10047,
+    "permissionitemname": "หน้าที่พนักงาน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10092,
+    "permissionitemid": 10048,
+    "permissionitemname": "User",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10093,
+    "permissionitemid": 10048,
+    "permissionitemname": "พนักงาน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10094,
+    "permissionitemid": 10049,
+    "permissionitemname": "Promotion",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10095,
+    "permissionitemid": 10049,
+    "permissionitemname": "โปรโมชัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10096,
+    "permissionitemid": 10051,
+    "permissionitemname": "Sale Mode",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10096,
+    "permissionitemid": 10050,
+    "permissionitemname": "Sale Mode Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10097,
+    "permissionitemid": 10051,
+    "permissionitemname": "ประเภทการขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10097,
+    "permissionitemid": 10050,
+    "permissionitemname": "กลุ่มประเภทการขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10098,
+    "permissionitemid": 10052,
+    "permissionitemname": "Kiosk Template",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10099,
+    "permissionitemid": 10052,
+    "permissionitemname": "Kiosk Template",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10100,
+    "permissionitemid": 10053,
+    "permissionitemname": "Kiosk Device",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10101,
+    "permissionitemid": 10053,
+    "permissionitemname": "อุปกรณ์ของ Kiosk",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10102,
+    "permissionitemid": 10054,
+    "permissionitemname": "Kiosk Langnuage",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10103,
+    "permissionitemid": 10054,
+    "permissionitemname": "ภาษาของ Kiosk",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10104,
+    "permissionitemid": 10055,
+    "permissionitemname": "Payment Mapping",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10105,
+    "permissionitemid": 10055,
+    "permissionitemname": "ผูกประเภทการชำระ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10108,
+    "permissionitemid": 10057,
+    "permissionitemname": "Manage Product Price",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10109,
+    "permissionitemid": 10057,
+    "permissionitemname": "การจัดการราคาสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10110,
+    "permissionitemid": 10058,
+    "permissionitemname": "Product Price",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10111,
+    "permissionitemid": 10058,
+    "permissionitemname": "ราคาสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10112,
+    "permissionitemid": 10059,
+    "permissionitemname": "Product Price Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10113,
+    "permissionitemid": 10059,
+    "permissionitemname": "กลุ่มราคาสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10114,
+    "permissionitemid": 10060,
+    "permissionitemname": "Product Price Date",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10023,
+    "permissionitemid": 10012,
+    "permissionitemname": "สาขา",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10106,
+    "permissionitemid": 10056,
+    "permissionitemname": "Shortcut Menu on POS",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10107,
+    "permissionitemid": 10056,
+    "permissionitemname": "เมนูลัดบน POS",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8248,
+    "permissionitemid": 8025,
+    "permissionitemname": "หมวดหมู่วัตถุดิบ",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8249,
+    "permissionitemid": 8025,
+    "permissionitemname": "Material Categories",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10115,
+    "permissionitemid": 10060,
+    "permissionitemname": "ช่วงเวลาราคาสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10116,
+    "permissionitemid": 10062,
+    "permissionitemname": "Sales Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10116,
+    "permissionitemid": 10061,
+    "permissionitemname": "Sale Reports",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10117,
+    "permissionitemid": 10062,
+    "permissionitemname": "รายงานการขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10117,
+    "permissionitemid": 10061,
+    "permissionitemname": "รายงานเกี่ยวกับการขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10118,
+    "permissionitemid": 10063,
+    "permissionitemname": "Sales Summary Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10119,
+    "permissionitemid": 10063,
+    "permissionitemname": "รายงานสรุปการขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10120,
+    "permissionitemid": 10064,
+    "permissionitemname": "Sales Revenue Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10121,
+    "permissionitemid": 10064,
+    "permissionitemname": "รายงานยอดขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10122,
+    "permissionitemid": 10065,
+    "permissionitemname": "Manage Printing",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10123,
+    "permissionitemid": 10065,
+    "permissionitemname": "การจัดการงานพิมพ์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10124,
+    "permissionitemid": 10066,
+    "permissionitemname": "Printing Type",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10125,
+    "permissionitemid": 10066,
+    "permissionitemname": "ประเภทงานพิมพ์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10126,
+    "permissionitemid": 10067,
+    "permissionitemname": "Printer",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10127,
+    "permissionitemid": 10067,
+    "permissionitemname": "เครื่องพิมพ์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10128,
+    "permissionitemid": 10068,
+    "permissionitemname": "Sales by Sale Mode Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10129,
+    "permissionitemid": 10068,
+    "permissionitemname": "รายงานการขายตามประเภทการขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10130,
+    "permissionitemid": 10069,
+    "permissionitemname": "Sales by Date Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10130,
+    "permissionitemid": 10070,
+    "permissionitemname": "Sales Monitoring Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10131,
+    "permissionitemid": 10070,
+    "permissionitemname": "รายงานติดตามการขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10131,
+    "permissionitemid": 10069,
+    "permissionitemname": "รายงานการขายตามวัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10132,
+    "permissionitemid": 10071,
+    "permissionitemname": "Export Data to Branches",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10133,
+    "permissionitemid": 10071,
+    "permissionitemname": "ส่งข้อมูลไปสาขา",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10134,
+    "permissionitemid": 10072,
+    "permissionitemname": "Payment Summary Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10135,
+    "permissionitemid": 10072,
+    "permissionitemname": "รายงานสรุปการชำระเงิน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10136,
+    "permissionitemid": 10073,
+    "permissionitemname": "Payment Detail Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10137,
+    "permissionitemid": 10073,
+    "permissionitemname": "รายงานรายละเอียดการชำระเงิน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10138,
+    "permissionitemid": 10074,
+    "permissionitemname": "Non-Sales Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10139,
+    "permissionitemid": 10074,
+    "permissionitemname": "รายงานที่ไม่ใช่การขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10140,
+    "permissionitemid": 10075,
+    "permissionitemname": "Sales Tax Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10141,
+    "permissionitemid": 10075,
+    "permissionitemname": "รายงานภาษีขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10142,
+    "permissionitemid": 10076,
+    "permissionitemname": "Cash In/Out Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10143,
+    "permissionitemid": 10076,
+    "permissionitemname": "รายงานเงินเข้าเงินออก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10142,
+    "permissionitemid": 10077,
+    "permissionitemname": "Full Tax Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10143,
+    "permissionitemid": 10077,
+    "permissionitemname": "รายงานภาษีขายเต็มรูป",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10144,
+    "permissionitemid": 10078,
+    "permissionitemname": "Shift Close Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10145,
+    "permissionitemid": 10078,
+    "permissionitemname": "รายงานการปิดกะ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10146,
+    "permissionitemid": 10079,
+    "permissionitemname": "Shift Close and End of Day Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10147,
+    "permissionitemid": 10079,
+    "permissionitemname": "รายงานการปิดกะและปิดสิ้นวัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10148,
+    "permissionitemid": 10080,
+    "permissionitemname": "Manage Voucher",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10149,
+    "permissionitemid": 10080,
+    "permissionitemname": "จัดการบัตรกำนัล",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10150,
+    "permissionitemid": 10081,
+    "permissionitemname": "Manage Configuration",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10151,
+    "permissionitemid": 10081,
+    "permissionitemname": "การจัดการตั้งค่า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10152,
+    "permissionitemid": 10082,
+    "permissionitemname": "Variables of System",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10153,
+    "permissionitemid": 10082,
+    "permissionitemname": "ตัวแปรในระบบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10154,
+    "permissionitemid": 10083,
+    "permissionitemname": "Preferences",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10155,
+    "permissionitemid": 10083,
+    "permissionitemname": "ตั้งค่าระบบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10156,
+    "permissionitemid": 10084,
+    "permissionitemname": "Interface SAP",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10157,
+    "permissionitemid": 10084,
+    "permissionitemname": "เชื่อมต่อกับระบบ SAP",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10158,
+    "permissionitemid": 10085,
+    "permissionitemname": "Import Master Data from SAP",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10159,
+    "permissionitemid": 10085,
+    "permissionitemname": "การนำเข้าข้อมูลหลักจาก SAP",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10160,
+    "permissionitemid": 10086,
+    "permissionitemname": "Export Sales Data to SAP",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10161,
+    "permissionitemid": 10086,
+    "permissionitemname": "การส่งข้อมูลการขายเข้า SAP",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10162,
+    "permissionitemid": 10087,
+    "permissionitemname": "Inventory Data to SAP",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10163,
+    "permissionitemid": 10087,
+    "permissionitemname": "การส่งข้อมูลสินค้าคงคลังเข้า SAP",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10164,
+    "permissionitemid": 10089,
+    "permissionitemname": "Content on Web Order",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10164,
+    "permissionitemid": 10088,
+    "permissionitemname": "Manage Mobile Content",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10165,
+    "permissionitemid": 10089,
+    "permissionitemname": "เนื้อหาบนเว็บสั่งออร์เดอร์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10165,
+    "permissionitemid": 10088,
+    "permissionitemname": "การจัดการเนื้อหาบนโมบาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10166,
+    "permissionitemid": 10090,
+    "permissionitemname": "Mobile Campaign",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10167,
+    "permissionitemid": 10090,
+    "permissionitemname": "แคมเปญบนโมบาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10168,
+    "permissionitemid": 10091,
+    "permissionitemname": "Mobile Promotion",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10169,
+    "permissionitemid": 10091,
+    "permissionitemname": "การจัดการโปรโมชันบนโมบาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10170,
+    "permissionitemid": 10092,
+    "permissionitemname": "Material Data",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10171,
+    "permissionitemid": 10092,
+    "permissionitemname": "ข้อมูลวัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10172,
+    "permissionitemid": 10093,
+    "permissionitemname": "Import Material Data",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10173,
+    "permissionitemid": 10093,
+    "permissionitemname": "นำเข้าข้อมูลวัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10174,
+    "permissionitemid": 10094,
+    "permissionitemname": "Import Material Cost Data",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10175,
+    "permissionitemid": 10094,
+    "permissionitemname": "นำเข้าข้อมูลราคาวัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10176,
+    "permissionitemid": 10095,
+    "permissionitemname": "Product Data",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10177,
+    "permissionitemid": 10095,
+    "permissionitemname": "ข้อมูลสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10178,
+    "permissionitemid": 10096,
+    "permissionitemname": "Import Product Data",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10179,
+    "permissionitemid": 10096,
+    "permissionitemname": "นำเข้าข้อมูลสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10182,
+    "permissionitemid": 10098,
+    "permissionitemname": "Import Product Recipe",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10183,
+    "permissionitemid": 10098,
+    "permissionitemname": "นำเข้าสูตรสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10184,
+    "permissionitemid": 10099,
+    "permissionitemname": "Manage Vendor",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10185,
+    "permissionitemid": 10099,
+    "permissionitemname": "การจัดการผู้จัดจำหน่าย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10186,
+    "permissionitemid": 10100,
+    "permissionitemname": "Vendor Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10187,
+    "permissionitemid": 10100,
+    "permissionitemname": "กลุ่มผู้จัดจำหน่าย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10188,
+    "permissionitemid": 10101,
+    "permissionitemname": "Vendor",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10189,
+    "permissionitemid": 10101,
+    "permissionitemname": "ผู้จัดจำหน่าย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10190,
+    "permissionitemid": 10102,
+    "permissionitemname": "Manage Document",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10191,
+    "permissionitemid": 10102,
+    "permissionitemname": "การจัดการเอกสาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10192,
+    "permissionitemid": 10103,
+    "permissionitemname": "Document Template",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10193,
+    "permissionitemid": 10103,
+    "permissionitemname": "ต้นแบบเอกสาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10194,
+    "permissionitemid": 10104,
+    "permissionitemname": "Sales by Time Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10195,
+    "permissionitemid": 10104,
+    "permissionitemname": "รายงานการขายตามช่วงเวลา",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10196,
+    "permissionitemid": 10105,
+    "permissionitemname": "Deposit Bank Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10197,
+    "permissionitemid": 10105,
+    "permissionitemname": "รายงานการนำฝากธนาคาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10198,
+    "permissionitemid": 10106,
+    "permissionitemname": "Sales VAT Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10199,
+    "permissionitemid": 10106,
+    "permissionitemname": "รายงานภาษีขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10200,
+    "permissionitemid": 10107,
+    "permissionitemname": "Question Management",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10201,
+    "permissionitemid": 10107,
+    "permissionitemname": "การจัดการคำถาม",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10202,
+    "permissionitemid": 10108,
+    "permissionitemname": "Opening Question",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10203,
+    "permissionitemid": 10108,
+    "permissionitemname": "คำถามเปิดร้าน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10204,
+    "permissionitemid": 10109,
+    "permissionitemname": "Management Reports",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10205,
+    "permissionitemid": 10109,
+    "permissionitemname": "รายงานเกี่ยวกับการจัดการ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10206,
+    "permissionitemid": 10110,
+    "permissionitemname": "Count Stock Data",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10207,
+    "permissionitemid": 10110,
+    "permissionitemname": "ข้อมูลนับสต๊อก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10208,
+    "permissionitemid": 10111,
+    "permissionitemname": "Import Count Stock Shop",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10209,
+    "permissionitemid": 10111,
+    "permissionitemname": "นำเข้าข้อมูลสาขานับสต๊อก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10210,
+    "permissionitemid": 10112,
+    "permissionitemname": "Import Count Stock Data",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10211,
+    "permissionitemid": 10112,
+    "permissionitemname": "นำเข้าข้อมูลนับสต๊อก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10212,
+    "permissionitemid": 10113,
+    "permissionitemname": "Export Sales Data",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10213,
+    "permissionitemid": 10113,
+    "permissionitemname": "ส่งออกข้อมูลการขาย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10400,
+    "permissionitemid": 10200,
+    "permissionitemname": "Marketing Reports",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10400,
+    "permissionitemid": 10201,
+    "permissionitemname": "Promotion Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10401,
+    "permissionitemid": 10201,
+    "permissionitemname": "รายงานโปรโมชัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10401,
+    "permissionitemid": 10200,
+    "permissionitemname": "รายงานเกี่ยวกับการตลาด",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10402,
+    "permissionitemid": 10203,
+    "permissionitemname": "Promotion Discount Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10402,
+    "permissionitemid": 10202,
+    "permissionitemname": "Promotion by Product Group Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10403,
+    "permissionitemid": 10203,
+    "permissionitemname": "รายงานส่วนลดโปรโมชัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10403,
+    "permissionitemid": 10202,
+    "permissionitemname": "รายงานโปรโมชันตามกลุ่มสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10404,
+    "permissionitemid": 10204,
+    "permissionitemname": "Product Group by Date Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10405,
+    "permissionitemid": 10204,
+    "permissionitemname": "รายงานกลุ่มสินค้าตามวัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10406,
+    "permissionitemid": 10205,
+    "permissionitemname": "Top Sales Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10407,
+    "permissionitemid": 10205,
+    "permissionitemname": "รายงานสินค้าขายดี",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10408,
+    "permissionitemid": 10206,
+    "permissionitemname": "7 Days Challenge Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10409,
+    "permissionitemid": 10206,
+    "permissionitemname": "รายงาน 7 วันอันตราย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10410,
+    "permissionitemid": 10207,
+    "permissionitemname": "Promotion Type Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10411,
+    "permissionitemid": 10207,
+    "permissionitemname": "รายงานประเภทโปรโมชัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10600,
+    "permissionitemid": 10300,
+    "permissionitemname": "Audit Reports",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10601,
+    "permissionitemid": 10300,
+    "permissionitemname": "รายงานเกี่ยวกับการตรวจสอบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10602,
+    "permissionitemid": 10301,
+    "permissionitemname": "Action History Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10403,
+    "permissionitemid": 10301,
+    "permissionitemname": "รายงานประวัติการกระทำ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10604,
+    "permissionitemid": 10302,
+    "permissionitemname": "Voided Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10405,
+    "permissionitemid": 10302,
+    "permissionitemname": "รายงานการยกเลิกบิล",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10606,
+    "permissionitemid": 10303,
+    "permissionitemname": "Print Bill Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10407,
+    "permissionitemid": 10303,
+    "permissionitemname": "รายงานการพิมพ์บิล",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10800,
+    "permissionitemid": 10400,
+    "permissionitemname": "Inventory Reports",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10801,
+    "permissionitemid": 10400,
+    "permissionitemname": "รายงานเกี่ยวกับคลังสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10802,
+    "permissionitemid": 10401,
+    "permissionitemname": "Stock Card Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10803,
+    "permissionitemid": 10401,
+    "permissionitemname": "รายงานสต๊อกการ์ด",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10804,
+    "permissionitemid": 10402,
+    "permissionitemname": "Document Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10805,
+    "permissionitemid": 10402,
+    "permissionitemname": "รายงานเอกสาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 11000,
+    "permissionitemid": 11000,
+    "permissionitemname": "Employee Reports",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 11001,
+    "permissionitemid": 11000,
+    "permissionitemname": "รายงานเกี่ยวกับพนักงาน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 11002,
+    "permissionitemid": 11001,
+    "permissionitemname": "Working Time Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 11003,
+    "permissionitemid": 11001,
+    "permissionitemname": "รายงานเข้าออกงาน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10214,
+    "permissionitemid": 10114,
+    "permissionitemname": "Document Type Group",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10215,
+    "permissionitemid": 10114,
+    "permissionitemname": "กลุ่มประเภทเอกสาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10216,
+    "permissionitemid": 10115,
+    "permissionitemname": "Document Type",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10217,
+    "permissionitemid": 10115,
+    "permissionitemname": "ประเภทเอกสาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10218,
+    "permissionitemid": 10116,
+    "permissionitemname": "EDC Type",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10219,
+    "permissionitemid": 10116,
+    "permissionitemname": "ประเภทเครื่องรูดบัตร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10022,
+    "permissionitemid": 10012,
+    "permissionitemname": "Shop",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10220,
+    "permissionitemid": 10117,
+    "permissionitemname": "Question",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10221,
+    "permissionitemid": 10117,
+    "permissionitemname": "คำถามหน้าร้าน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10222,
+    "permissionitemid": 10118,
+    "permissionitemname": "Promotion Cooperative",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10223,
+    "permissionitemid": 10118,
+    "permissionitemname": "โปรโมชันร่วม",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10224,
+    "permissionitemid": 10119,
+    "permissionitemname": "Promotion Cooperative Company",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10225,
+    "permissionitemid": 10119,
+    "permissionitemname": "บริษัทที่ทำโปรโมชันร่วม",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70001,
+    "permissionitemid": 70001,
+    "permissionitemname": "Working Time",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70002,
+    "permissionitemid": 70001,
+    "permissionitemname": "บันทึกการเข้า-ออกงาน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70003,
+    "permissionitemid": 70002,
+    "permissionitemname": "Out of Stock Setting",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70004,
+    "permissionitemid": 70002,
+    "permissionitemname": "การตั้งค่าสินค้าหมด",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70005,
+    "permissionitemid": 70003,
+    "permissionitemname": "POS Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70006,
+    "permissionitemid": 70003,
+    "permissionitemname": "รายงานหน้าร้าน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70007,
+    "permissionitemid": 70004,
+    "permissionitemname": "Member Manager",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70008,
+    "permissionitemid": 70004,
+    "permissionitemname": "การจัดการระบบสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70009,
+    "permissionitemid": 70005,
+    "permissionitemname": "Member Information",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70010,
+    "permissionitemid": 70005,
+    "permissionitemname": "แสดงข้อมูลสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70011,
+    "permissionitemid": 70006,
+    "permissionitemname": "POS Utility",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70012,
+    "permissionitemid": 70006,
+    "permissionitemname": "งานทั่วไปสำหรับ POS",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70013,
+    "permissionitemid": 70007,
+    "permissionitemname": "Synchronus data to HQ",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70014,
+    "permissionitemid": 70007,
+    "permissionitemname": "ส่งข้อมูลไปยังสำนักงานใหญ่",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70015,
+    "permissionitemid": 70008,
+    "permissionitemname": "Front Redemption",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70016,
+    "permissionitemid": 70008,
+    "permissionitemname": "การแลกคะแนน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70101,
+    "permissionitemid": 70051,
+    "permissionitemname": "Add Member",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70102,
+    "permissionitemid": 70051,
+    "permissionitemname": "เพิ่มสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70103,
+    "permissionitemid": 70052,
+    "permissionitemname": "Edit Member",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70104,
+    "permissionitemid": 70052,
+    "permissionitemname": "แก้ไขข้อมูลสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70105,
+    "permissionitemid": 70053,
+    "permissionitemname": "Delete Member",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70106,
+    "permissionitemid": 70053,
+    "permissionitemname": "ลบสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70151,
+    "permissionitemid": 70071,
+    "permissionitemname": "End Day Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70152,
+    "permissionitemid": 70071,
+    "permissionitemname": "รายงานปิดสิ้นวัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70153,
+    "permissionitemid": 70072,
+    "permissionitemname": "Session Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70154,
+    "permissionitemid": 70072,
+    "permissionitemname": "รายงานปิดกะพนักงาน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70155,
+    "permissionitemid": 70073,
+    "permissionitemname": "Bill Receipt Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70156,
+    "permissionitemid": 70073,
+    "permissionitemname": "รายงานแสดงใบเสร็จรับเงิน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70157,
+    "permissionitemid": 70074,
+    "permissionitemname": "Sales by Product Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70158,
+    "permissionitemid": 70074,
+    "permissionitemname": "รายงานการขายตามสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70201,
+    "permissionitemid": 70101,
+    "permissionitemname": "Edit Initial Cash",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70202,
+    "permissionitemid": 70101,
+    "permissionitemname": "แก้ไขเงินตั้งต้น",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70203,
+    "permissionitemid": 70102,
+    "permissionitemname": "Cash In",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70204,
+    "permissionitemid": 70102,
+    "permissionitemname": "Cash In",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70205,
+    "permissionitemid": 70103,
+    "permissionitemname": "Cash Out",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70206,
+    "permissionitemid": 70103,
+    "permissionitemname": "Cash Out",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70207,
+    "permissionitemid": 70104,
+    "permissionitemname": "Expense",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70208,
+    "permissionitemid": 70104,
+    "permissionitemname": "ค่าใช้จ่าย",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70209,
+    "permissionitemid": 70105,
+    "permissionitemname": "FingerPrint Register",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70210,
+    "permissionitemid": 70105,
+    "permissionitemname": "ลงทะเบียนลายนิ้วมือ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70211,
+    "permissionitemid": 70106,
+    "permissionitemname": "Exchange Rate",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70212,
+    "permissionitemid": 70106,
+    "permissionitemname": "อัตราแลกเปลี่ยนเงิน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70213,
+    "permissionitemid": 70107,
+    "permissionitemname": "Void Receipt",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70214,
+    "permissionitemid": 70107,
+    "permissionitemname": "ยกเลิกใบเสร็จรัลเงิน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70215,
+    "permissionitemid": 70108,
+    "permissionitemname": "Reprint Receipt",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70216,
+    "permissionitemid": 70108,
+    "permissionitemname": "พิมพ์ใบเสร็จรับเงินซ้ำ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70217,
+    "permissionitemid": 70109,
+    "permissionitemname": "Print Full Tax Invoice",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70218,
+    "permissionitemid": 70109,
+    "permissionitemname": "พิมพ์ใบกำกับภาษีเต็มรูป",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70219,
+    "permissionitemid": 70110,
+    "permissionitemname": "Open Cash Drawer",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70220,
+    "permissionitemid": 70110,
+    "permissionitemname": "เปิดลิ้นชัก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70221,
+    "permissionitemid": 70111,
+    "permissionitemname": "Manual Drop Cash",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70222,
+    "permissionitemid": 70111,
+    "permissionitemname": "Manual Drop Cash",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70223,
+    "permissionitemid": 70112,
+    "permissionitemname": "Close Session Process",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70224,
+    "permissionitemid": 70112,
+    "permissionitemname": "ปิดกะพนักงาน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70225,
+    "permissionitemid": 70113,
+    "permissionitemname": "End Day Process",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70226,
+    "permissionitemid": 70113,
+    "permissionitemname": "ปิดสิ้นวัน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70227,
+    "permissionitemid": 70114,
+    "permissionitemname": "Bank Deposit Confirm",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70228,
+    "permissionitemid": 70114,
+    "permissionitemname": "ยืนยันการฝากเงินเข้าธนาคาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70229,
+    "permissionitemid": 70115,
+    "permissionitemname": "Bank Deposit History",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70230,
+    "permissionitemid": 70115,
+    "permissionitemname": "ดูประวัติการฝากเงินเข้าธนาคาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70237,
+    "permissionitemid": 70119,
+    "permissionitemname": "CN FullTax Invoice",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70238,
+    "permissionitemid": 70119,
+    "permissionitemname": "CN FullTax Invoice",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70401,
+    "permissionitemid": 70201,
+    "permissionitemname": "Edit Item Qty",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70402,
+    "permissionitemid": 70201,
+    "permissionitemname": "แก้ไขจำนวนรายการ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70403,
+    "permissionitemid": 70202,
+    "permissionitemname": "Delete Item",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70404,
+    "permissionitemid": 70202,
+    "permissionitemname": "ลบรายการ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70405,
+    "permissionitemid": 70203,
+    "permissionitemname": "Add/Edit Comment",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70406,
+    "permissionitemid": 70203,
+    "permissionitemname": "เพิ่ม/แก้ไขหมายเหตุรายการ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70407,
+    "permissionitemid": 70204,
+    "permissionitemname": "Show Bill Detail",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70408,
+    "permissionitemid": 70204,
+    "permissionitemname": "แสดงรายละเอียดบิล",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70409,
+    "permissionitemid": 70205,
+    "permissionitemname": "Hold Order",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70410,
+    "permissionitemid": 70205,
+    "permissionitemname": "การพักบิล",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70411,
+    "permissionitemid": 70206,
+    "permissionitemname": "Use Promotion",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70412,
+    "permissionitemid": 70206,
+    "permissionitemname": "ใช้โปรโมชั่น",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70413,
+    "permissionitemid": 70207,
+    "permissionitemname": "Use Other Discount",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70414,
+    "permissionitemid": 70207,
+    "permissionitemname": "ใช้ส่วนลดอื่นๆ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70415,
+    "permissionitemid": 70208,
+    "permissionitemname": "Use Coupon/Voucher",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70416,
+    "permissionitemid": 70208,
+    "permissionitemname": "ใช้คูปองหรือ Voucher",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70417,
+    "permissionitemid": 70209,
+    "permissionitemname": "Redeeem",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70418,
+    "permissionitemid": 70209,
+    "permissionitemname": "แลกแต้ม",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70419,
+    "permissionitemid": 70210,
+    "permissionitemname": "Save Order (Table)",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70420,
+    "permissionitemid": 70210,
+    "permissionitemname": "บันทึกรายการ (ไม่พิมพ์ครัว-โต๊ะ)",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70421,
+    "permissionitemid": 70211,
+    "permissionitemname": "Print to Kitchen",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70422,
+    "permissionitemid": 70211,
+    "permissionitemname": "พิมพ์เข้าครัว",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70423,
+    "permissionitemid": 70212,
+    "permissionitemname": "Edit Buffet Time",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70424,
+    "permissionitemid": 70212,
+    "permissionitemname": "แก้ไขเวลาปุบเฟย์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70425,
+    "permissionitemid": 70213,
+    "permissionitemname": "Edit Customer Info",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70426,
+    "permissionitemid": 70213,
+    "permissionitemname": "แก้ไขข้อมูลลูกค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70427,
+    "permissionitemid": 70214,
+    "permissionitemname": "Edit Question",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70428,
+    "permissionitemid": 70214,
+    "permissionitemname": "แก้ไขคำถาม",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70429,
+    "permissionitemid": 70215,
+    "permissionitemname": "Cancel Transaction",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70430,
+    "permissionitemid": 70215,
+    "permissionitemname": "ยกเลิกรายการในบิลทั้งหมด",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70431,
+    "permissionitemid": 70216,
+    "permissionitemname": "Set/Cancel Member",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70432,
+    "permissionitemid": 70216,
+    "permissionitemname": "กำหนด/ยกเลิกสมาชิก",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70433,
+    "permissionitemid": 70217,
+    "permissionitemname": "Print Long Bill",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70434,
+    "permissionitemid": 70217,
+    "permissionitemname": "พิมพ์ใบตรวจสอบรายการสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70435,
+    "permissionitemid": 70218,
+    "permissionitemname": "Clone Bill",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70436,
+    "permissionitemid": 70218,
+    "permissionitemname": "การลอกรายการใบเสร็จ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70437,
+    "permissionitemid": 70219,
+    "permissionitemname": "Reprint Summary",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70438,
+    "permissionitemid": 70219,
+    "permissionitemname": "พิมพ์ใบสรุปรายการซ้ำ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70439,
+    "permissionitemid": 70220,
+    "permissionitemname": "Reprint Order to Kitchen",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70440,
+    "permissionitemid": 70220,
+    "permissionitemname": "พิมพ์ใบเข้าครัวซ้ำ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70601,
+    "permissionitemid": 70301,
+    "permissionitemname": "Merge Table",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70602,
+    "permissionitemid": 70301,
+    "permissionitemname": "รวมโต๊ะ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70603,
+    "permissionitemid": 70302,
+    "permissionitemname": "Move Table",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70604,
+    "permissionitemid": 70302,
+    "permissionitemname": "ย้ายโต๊ะ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70605,
+    "permissionitemid": 70303,
+    "permissionitemname": "Move Order Item",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70606,
+    "permissionitemid": 70303,
+    "permissionitemname": "ย้ายบางรายการ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70607,
+    "permissionitemid": 70304,
+    "permissionitemname": "Show Bill Detail",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70608,
+    "permissionitemid": 70304,
+    "permissionitemname": "แสดงรายการใบเสร็จ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70609,
+    "permissionitemid": 70305,
+    "permissionitemname": "Split Table",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70610,
+    "permissionitemid": 70305,
+    "permissionitemname": "แยกโต๊ะ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70611,
+    "permissionitemid": 70306,
+    "permissionitemname": "Split Bill",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70612,
+    "permissionitemid": 70306,
+    "permissionitemname": "แยกใบเสร็จ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70613,
+    "permissionitemid": 70307,
+    "permissionitemname": "Close Table",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70614,
+    "permissionitemid": 70307,
+    "permissionitemname": "ปิดโต๊ะ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70615,
+    "permissionitemid": 70308,
+    "permissionitemname": "Paymentl",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70616,
+    "permissionitemid": 70308,
+    "permissionitemname": "เก็บเงิน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10230,
+    "permissionitemid": 10122,
+    "permissionitemname": "Buffet Type",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10231,
+    "permissionitemid": 10122,
+    "permissionitemname": "ประเภทบุฟเฟต์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10228,
+    "permissionitemid": 10121,
+    "permissionitemname": "Buffet Tier",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10229,
+    "permissionitemid": 10121,
+    "permissionitemname": "ระดับขั้นบุฟเฟต์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10241,
+    "permissionitemid": 10127,
+    "permissionitemname": "จัดการผังร้าน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10234,
+    "permissionitemid": 10124,
+    "permissionitemname": "Buffet Customer",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10235,
+    "permissionitemid": 10124,
+    "permissionitemname": "ประเภทลูกค้าบุฟเฟต์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10236,
+    "permissionitemid": 10125,
+    "permissionitemname": "Buffet Product",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10237,
+    "permissionitemid": 10125,
+    "permissionitemname": "สินค้าบุฟเฟต์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10238,
+    "permissionitemid": 10126,
+    "permissionitemname": "Buffet Mapping",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10239,
+    "permissionitemid": 10126,
+    "permissionitemname": "ผูกความสัมพันธ์บุฟเฟต์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10242,
+    "permissionitemid": 10128,
+    "permissionitemname": "Zone",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10243,
+    "permissionitemid": 10128,
+    "permissionitemname": "โซน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10244,
+    "permissionitemid": 10129,
+    "permissionitemname": "Table",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10245,
+    "permissionitemid": 10129,
+    "permissionitemname": "โต๊ะ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10246,
+    "permissionitemid": 10130,
+    "permissionitemname": "Image",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10247,
+    "permissionitemid": 10130,
+    "permissionitemname": "รูปของโต๊ะ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10248,
+    "permissionitemid": 10131,
+    "permissionitemname": "Layout",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10249,
+    "permissionitemid": 10131,
+    "permissionitemname": "ผังร้าน",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10254,
+    "permissionitemid": 10134,
+    "permissionitemname": "Delivery Platform",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10255,
+    "permissionitemid": 10134,
+    "permissionitemname": "พาร์ทเนอร์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10044,
+    "permissionitemid": 10024,
+    "permissionitemname": "Shortcut Menu on POS",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10045,
+    "permissionitemid": 10024,
+    "permissionitemname": "เมนูลัดบน POS",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70649,
+    "permissionitemid": 100017,
+    "permissionitemname": "Partner Order Monitor",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70650,
+    "permissionitemid": 100017,
+    "permissionitemname": "ติดตามออเดอร์จากพาร์ทเนอร์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10608,
+    "permissionitemid": 10304,
+    "permissionitemname": "Anomaly & Time Variance Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10609,
+    "permissionitemid": 10304,
+    "permissionitemname": "รายงานตรวจสอบความผิดปกติและระยะเวลาการทำรายการ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10610,
+    "permissionitemid": 10305,
+    "permissionitemname": "Void & Cancellation Rate Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10611,
+    "permissionitemid": 10305,
+    "permissionitemname": "รายงานสัดส่วนการยกเลิกรายการ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70657,
+    "permissionitemid": 8026,
+    "permissionitemname": "ใบผลิต",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70658,
+    "permissionitemid": 8026,
+    "permissionitemname": "Production",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70665,
+    "permissionitemid": 8029,
+    "permissionitemname": "ปรับสต็อก",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70661,
+    "permissionitemid": 8024,
+    "permissionitemname": "สินค้า HAVI",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70668,
+    "permissionitemid": 8030,
+    "permissionitemname": "Material Master",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70663,
+    "permissionitemid": 8028,
+    "permissionitemname": "คืนสินค้าผู้จำหน่าย",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70667,
+    "permissionitemid": 8030,
+    "permissionitemname": "ข้อมูลวัตถุดิบ",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70664,
+    "permissionitemid": 8028,
+    "permissionitemname": "Return to Vendor",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70666,
+    "permissionitemid": 8029,
+    "permissionitemname": "Stock Adjustment",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70662,
+    "permissionitemid": 8024,
+    "permissionitemname": "HAVI Products",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10226,
+    "permissionitemid": 10120,
+    "permissionitemname": "Buffet Management",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10227,
+    "permissionitemid": 10120,
+    "permissionitemname": "การจัดการบุฟเฟต์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10232,
+    "permissionitemid": 10123,
+    "permissionitemname": "Buffet Time",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10233,
+    "permissionitemid": 10123,
+    "permissionitemname": "กำหนดเวลาบุฟเฟต์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10252,
+    "permissionitemid": 10133,
+    "permissionitemname": "Delivery Content",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10253,
+    "permissionitemid": 10133,
+    "permissionitemname": "จัดการเมนูเทมเพลท",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70647,
+    "permissionitemid": 100016,
+    "permissionitemname": "E-Tax Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70648,
+    "permissionitemid": 100016,
+    "permissionitemname": "รายงาน E-Tax",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10250,
+    "permissionitemid": 10132,
+    "permissionitemname": "Delivery",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10251,
+    "permissionitemid": 10132,
+    "permissionitemname": "เดลิเวอรี่",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 10806,
+    "permissionitemid": 10403,
+    "permissionitemname": "RO Document Report",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 10807,
+    "permissionitemid": 10403,
+    "permissionitemname": "รายงานการรับวัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70651,
+    "permissionitemid": 100018,
+    "permissionitemname": "Menu Sync Monitor",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70652,
+    "permissionitemid": 100018,
+    "permissionitemname": "ติดตามการซิงค์เมนู",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70653,
+    "permissionitemid": 100019,
+    "permissionitemname": "Kiosk Menu",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70654,
+    "permissionitemid": 100019,
+    "permissionitemname": "เมนู Kiosk",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70655,
+    "permissionitemid": 100020,
+    "permissionitemname": "Credit Payment Button",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70619,
+    "permissionitemid": 100002,
+    "permissionitemname": "Category Hierarchy",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70620,
+    "permissionitemid": 100002,
+    "permissionitemname": "โครงสร้างหมวดหมู่",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70617,
+    "permissionitemid": 100001,
+    "permissionitemname": "Item Master",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70618,
+    "permissionitemid": 100001,
+    "permissionitemname": "รายการสินค้า/วัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70621,
+    "permissionitemid": 100003,
+    "permissionitemname": "Product List",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70622,
+    "permissionitemid": 100003,
+    "permissionitemname": "รายการสินค้า",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70623,
+    "permissionitemid": 100004,
+    "permissionitemname": "Material List",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70624,
+    "permissionitemid": 100004,
+    "permissionitemname": "รายการวัตถุดิบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70625,
+    "permissionitemid": 100005,
+    "permissionitemname": "Buffet Questions",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70626,
+    "permissionitemid": 100005,
+    "permissionitemname": "จัดการคำถามบุฟเฟต์",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70627,
+    "permissionitemid": 100006,
+    "permissionitemname": "Shop Category Hierarchy",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70628,
+    "permissionitemid": 100006,
+    "permissionitemname": "โครงสร้างหมวดหมู่สาขา",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70629,
+    "permissionitemid": 100007,
+    "permissionitemname": "Manage Recipe",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70630,
+    "permissionitemid": 100007,
+    "permissionitemname": "การจัดการสูตรอาหาร",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70631,
+    "permissionitemid": 100008,
+    "permissionitemname": "Manage Combo",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70632,
+    "permissionitemid": 100008,
+    "permissionitemname": "การจัดการชุด combo",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70633,
+    "permissionitemid": 100009,
+    "permissionitemname": "System logs",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70634,
+    "permissionitemid": 100009,
+    "permissionitemname": "บันทึกระบบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70635,
+    "permissionitemid": 100010,
+    "permissionitemname": "Audit log",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70636,
+    "permissionitemid": 100010,
+    "permissionitemname": "ประวัติการแก้ไข",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70637,
+    "permissionitemid": 100011,
+    "permissionitemname": "Error log",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70638,
+    "permissionitemid": 100011,
+    "permissionitemname": "บันทึกข้อผิดพลาด",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70639,
+    "permissionitemid": 100012,
+    "permissionitemname": "System settings",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70640,
+    "permissionitemid": 100012,
+    "permissionitemname": "ตั้งค่าระบบ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70641,
+    "permissionitemid": 100013,
+    "permissionitemname": "Dashboard reporting views",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70642,
+    "permissionitemid": 100013,
+    "permissionitemname": "มุมมองรายงาน Dashboard",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70643,
+    "permissionitemid": 100014,
+    "permissionitemname": "Dashboard: edit layout",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70644,
+    "permissionitemid": 100014,
+    "permissionitemname": "Dashboard: แก้ไข layout",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70645,
+    "permissionitemid": 100015,
+    "permissionitemname": "Dashboard: layout settings",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70646,
+    "permissionitemid": 100015,
+    "permissionitemname": "Dashboard: ตั้งค่า layout",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8200,
+    "permissionitemid": 8001,
+    "permissionitemname": "ศูนย์คลัง",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8201,
+    "permissionitemid": 8001,
+    "permissionitemname": "Inventory Hub",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8202,
+    "permissionitemid": 8002,
+    "permissionitemname": "ใบขอซื้อ (PR)",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8203,
+    "permissionitemid": 8002,
+    "permissionitemname": "Purchase Request",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8204,
+    "permissionitemid": 8003,
+    "permissionitemname": "ใบสั่งซื้อ (PO)",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8205,
+    "permissionitemid": 8003,
+    "permissionitemname": "Purchase Order",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8206,
+    "permissionitemid": 8004,
+    "permissionitemname": "ใบรับสินค้า (RO)",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8207,
+    "permissionitemid": 8004,
+    "permissionitemname": "Goods Receipt",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8208,
+    "permissionitemid": 8005,
+    "permissionitemname": "รับสินค้าตรง (DRO)",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8209,
+    "permissionitemid": 8005,
+    "permissionitemname": "Direct Receive",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8210,
+    "permissionitemid": 8006,
+    "permissionitemname": "โอนสินค้า",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8211,
+    "permissionitemid": 8006,
+    "permissionitemname": "Transfer",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8212,
+    "permissionitemid": 8007,
+    "permissionitemname": "ปรับเพิ่มสต็อก",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8213,
+    "permissionitemid": 8007,
+    "permissionitemname": "Stock Adjust In",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8214,
+    "permissionitemid": 8008,
+    "permissionitemname": "ปรับลดสต็อก",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8215,
+    "permissionitemid": 8008,
+    "permissionitemname": "Stock Adjust Out",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8216,
+    "permissionitemid": 8009,
+    "permissionitemname": "นับสต็อก",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8217,
+    "permissionitemid": 8009,
+    "permissionitemname": "Stock Count",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8218,
+    "permissionitemid": 8010,
+    "permissionitemname": "บัตรสินค้า",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8219,
+    "permissionitemid": 8010,
+    "permissionitemname": "Stock Card",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8220,
+    "permissionitemid": 8011,
+    "permissionitemname": "หน่วยต่อเอกสาร",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8221,
+    "permissionitemid": 8011,
+    "permissionitemname": "Document Units",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8222,
+    "permissionitemid": 8012,
+    "permissionitemname": "บันทึกระบบ",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8223,
+    "permissionitemid": 8012,
+    "permissionitemname": "App Logs",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8224,
+    "permissionitemid": 8013,
+    "permissionitemname": "สร้างเอกสาร",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8225,
+    "permissionitemid": 8013,
+    "permissionitemname": "Create Document",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8226,
+    "permissionitemid": 8014,
+    "permissionitemname": "ส่งเอกสาร",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8227,
+    "permissionitemid": 8014,
+    "permissionitemname": "Submit Document",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8228,
+    "permissionitemid": 8015,
+    "permissionitemname": "อนุมัติเอกสาร",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8229,
+    "permissionitemid": 8015,
+    "permissionitemname": "Approve Document",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8230,
+    "permissionitemid": 8016,
+    "permissionitemname": "ยกเลิกเอกสาร",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8231,
+    "permissionitemid": 8016,
+    "permissionitemname": "Cancel Document",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8232,
+    "permissionitemid": 8017,
+    "permissionitemname": "ต้นทุนกำไร",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8233,
+    "permissionitemid": 8017,
+    "permissionitemname": "Cost Profit",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8234,
+    "permissionitemid": 8018,
+    "permissionitemname": "คำนวณสต็อกใหม่",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8235,
+    "permissionitemid": 8018,
+    "permissionitemname": "Admin Recalc",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8236,
+    "permissionitemid": 8019,
+    "permissionitemname": "ตั้งต้นสต๊อก",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8237,
+    "permissionitemid": 8019,
+    "permissionitemname": "Opening Stock",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8238,
+    "permissionitemid": 8020,
+    "permissionitemname": "ราคา Vendor",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8239,
+    "permissionitemid": 8020,
+    "permissionitemname": "Vendor Pricing",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8240,
+    "permissionitemid": 8021,
+    "permissionitemname": "ค่าขนส่ง",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8241,
+    "permissionitemid": 8021,
+    "permissionitemname": "Freight",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8242,
+    "permissionitemid": 8022,
+    "permissionitemname": "Purchase Template",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8243,
+    "permissionitemid": 8022,
+    "permissionitemname": "Purchase Template",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 8244,
+    "permissionitemid": 8023,
+    "permissionitemname": "ตั้งค่าระบบ",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 8245,
+    "permissionitemid": 8023,
+    "permissionitemname": "System Settings",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70656,
+    "permissionitemid": 100020,
+    "permissionitemname": "ปุ่มชำระเงินเชื่อ",
+    "langid": 2
+  },
+  {
+    "permissionitemnameid": 70659,
+    "permissionitemid": 8027,
+    "permissionitemname": "รายงานการจัดซื้อ",
+    "langid": 1
+  },
+  {
+    "permissionitemnameid": 70660,
+    "permissionitemid": 8027,
+    "permissionitemname": "Report Spending",
+    "langid": 2
+  }
+]
