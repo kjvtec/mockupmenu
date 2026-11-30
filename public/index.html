@@ -122,6 +122,16 @@ svg.i{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.8;stro
 .sec-box .sm.sub.sel{background:var(--s-sel);box-shadow:inset 3px 0 var(--s-ink)}
 .sec-box .sm.sub.sel::before{background:var(--s-ink);border-color:var(--s-ink)}
 
+/* highlighted critical shift/EOD items (ปิดกะ, Manage Shift, End of Day) */
+.tr.hl-item:not(.th):not(.del){background:#fff4d6;border-bottom-color:#f0c975}
+.tr.hl-item:not(.th):not(.del):hover{background:#ffebb8}
+.tr.hl-item>div:first-child{box-shadow:inset 4px 0 #d97706}
+.tr.hl-item .nm .pri,.tr.hl-item .ico{color:#9a3412!important;font-weight:700}
+.tr.hl-item .nm .alt{color:#b45309;font-weight:600}
+.sm.hl-item{background:#fff4d6!important;color:#9a3412!important;font-weight:700!important;box-shadow:inset 3px 0 #d97706;margin:2px 0}
+.sm.hl-item:hover{background:#ffebb8!important}
+.sm.hl-item .ico{color:#c2410c!important}
+
 /* top-bar shortcut and the Inventory Online screen (own sidebar and header, as in the reference) */
 .btn.inv{background:#e0f2fe;border-color:#b6e0f7;color:#075985;font-weight:600}
 .btn.inv:hover:not(:disabled){background:#cdeafd;color:#075985}
@@ -1142,6 +1152,8 @@ const SECTION_THEME = new Map([
 const sectionOf = n => { let top=n; while(top.parent) top=top.parent; return top.type==='group' ? SECTION_THEME.get(top.id)||'' : ''; };
 /* Groups opened from a top-bar button instead of the sidebar (still managed in the tree). */
 const HEADER_GROUPS = new Set([8000]);   // Inventory Online
+/* Highlighted items (bold + accent color in both sidebar and tree). */
+const HIGHLIGHT_ITEMS = new Set([100028, 100029, 100030]);   // ปิดกะ, Manage Shift, End of Day
 
 /* ============ render ============ */
 function render(){ renderTree(); renderSide(); renderTop(); if(UI.drawer) renderDrawer(); }
@@ -1203,7 +1215,8 @@ function renderTree(){
 }
 
 function rowHtml(n,kidCount,open){
-  const cls = ['tr',n.type, n.effDel?'del':'', UI.selected===n.key?'sel':'', sectionOf(n)&&'sec '+sectionOf(n),drag&&drag.key===n.key?'dragging':''].join(' ');
+  const hlItem = n.type==='item' && HIGHLIGHT_ITEMS.has(n.id);
+  const cls = ['tr',n.type, n.effDel?'del':'', UI.selected===n.key?'sel':'', sectionOf(n)&&'sec '+sectionOf(n), hlItem?'hl-item':'', drag&&drag.key===n.key?'dragging':''].join(' ');
   const movable = n.type!=='orphan';
   let pri, alt='';
   if(UI.lang==='en') pri = n.en; else pri = n.th;
@@ -1252,7 +1265,8 @@ function renderSide(){
     const kids = n.children.filter(vis);
     const open = UI.sideOpen.has(n.key);
     const icon = iconOf(n) ? iconHtml(iconOf(n)) : '';
-    html.push(`<button class="sm sub ${icon?'hasico':''} ${UI.selected===n.key?'sel':''} ${open?'open':''}" style="padding-left:${14+depth*16}px" data-side="${n.key}" data-kids="${kids.length}">${icon}<span class="lbl" title="${esc(label(n,lang))}">${esc(label(n,lang))}</span>${kids.length?`<span class="chev">${svg('chev')}</span>`:''}</button>`);
+    const hlItem = n.type==='item' && HIGHLIGHT_ITEMS.has(n.id);
+    html.push(`<button class="sm sub ${icon?'hasico':''} ${hlItem?'hl-item':''} ${UI.selected===n.key?'sel':''} ${open?'open':''}" style="padding-left:${14+depth*16}px" data-side="${n.key}" data-kids="${kids.length}">${icon}<span class="lbl" title="${esc(label(n,lang))}">${esc(label(n,lang))}</span>${kids.length?`<span class="chev">${svg('chev')}</span>`:''}</button>`);
     if(open) kids.forEach(c=>sub(c,depth+1));
   };
   for(const g of M.groups){
